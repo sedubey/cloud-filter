@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 /data/
 /filtered_results/
 src/presentation_results/
@@ -13,3 +14,13 @@ data/
 **/filtered_results/**
 **/presentation_results/**
 >>>>>>> 7e45d33 (adding all files to github)
+=======
+# Ignore the data folder in the root
+/data/
+
+# Ignore any folder named presentation_results anywhere (including inside src)
+**/presentation_results/
+
+# General catch-all for the others
+filtered_results/
+>>>>>>> 153ffe0 (add git ignored)
