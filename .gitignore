@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 /data/
 /filtered_results/
 src/presentation_results/
+=======
+filtered_results/
+presentation_results/
+data/
+>>>>>>> 477c1d4 (Initial commit without large data)
